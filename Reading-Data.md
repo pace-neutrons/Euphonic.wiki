@@ -1,4 +1,3 @@
-##### Reading Data
 There are 3 different data classes, BandsData, PhononData and InterpolationData
 for reading CASTEP .bands, .phonon and .castep_bin files respectively. This object
 needs to be created with a seedname argument, and optionally a path argument.
