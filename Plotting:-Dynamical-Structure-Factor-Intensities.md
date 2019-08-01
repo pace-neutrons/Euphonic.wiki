@@ -4,9 +4,9 @@ To plot the S(Q,w) map, sqw_map must first be called on the data object:
 ```
 #!python
 
-from simphony.data.interpolation import InterpolationData
-from simphony.calculate.scattering import sqw_map
-from simphony.plot.dispersion import plot_sqw_map
+from euphonic.data.interpolation import InterpolationData
+from euphonic.calculate.scattering import sqw_map
+from euphonic.plot.dispersion import plot_sqw_map
 import numpy as np
 
 seedname = 'graphite'
