@@ -5,9 +5,9 @@ To plot DOS, the DOS must first be calculated with the calculate_dos function, w
 ```
 #!python
 
-from simphony.data.bands import BandsData
-from simphony.calculate.dos import calculate_dos
-from simphony.plot.dos import plot_dos
+from euphonic.data.bands import BandsData
+from euphonic.calculate.dos import calculate_dos
+from euphonic.plot.dos import plot_dos
 
 seedname = 'graphite'
 bdata = BandsData(seedname)
