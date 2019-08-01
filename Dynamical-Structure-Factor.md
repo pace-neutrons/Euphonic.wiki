@@ -8,8 +8,8 @@ For more details see the example below and the docstring
 ```
 #!python
 
-from simphony.data.interpolation import InterpolationData
-from simphony.calculate.scattering import structure_factor
+from euphonic.data.interpolation import InterpolationData
+from euphonic.calculate.scattering import structure_factor
 import numpy as np
 
 seedname = 'graphite'

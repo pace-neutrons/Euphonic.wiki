@@ -11,7 +11,7 @@ For more details see the docstring
 ```
 #!python
 
-from simphony.data.interpolation import InterpolationData
+from euphonic.data.interpolation import InterpolationData
 import seekpath as skp
 
 seedname = 'graphite'
