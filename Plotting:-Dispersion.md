@@ -4,9 +4,9 @@ Dispersion plotting is fairly straightforward. For phonons, the frequencies can 
 ```
 #!python
 
-from simphony.data.phonon import PhononData
-from simphony.calculate.dispersion import reorder_freqs
-from simphony.plot.dispersion import plot_dispersion
+from euphonic.data.phonon import PhononData
+from euphonic.calculate.dispersion import reorder_freqs
+from euphonic.plot.dispersion import plot_dispersion
 
 seedname = 'graphite'
 pdata = PhononData(seedname)
