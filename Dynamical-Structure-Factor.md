@@ -4,7 +4,6 @@ The structure_factor function also has several optional arguments:
 *   `T` - The temperature in Kelvin to use when calculating the Bose and Debye-Waller factors. Default: 5K  
 *   `dw_arg` - A length 3 list describing the LxMxN grid on which to calculate the Debye-Waller factor. This can only be calculated for InterpolationData objects and by default is not calculated.
 
-For more details see the example below and the docstring
 ```
 #!python
 
@@ -23,4 +22,4 @@ idata.calculate_fine_phonons(qpts)
 sf = idata.calculate_structure_factor(scattering_lengths, T=100, dw_arg=[4,4,4])
 ```
 
-Documentation for calculate_structure_factor can be found [here](https://euphonic.readthedocs.io/en/latest/euphonic.data.interpolation.html#euphonic.data.interpolation.InterpolationData.calculate_structure_factor)
+More detailed documentation for calculate_structure_factor can be found [here](https://euphonic.readthedocs.io/en/latest/euphonic.data.interpolation.html#euphonic.data.interpolation.InterpolationData.calculate_structure_factor)
