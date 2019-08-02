@@ -22,3 +22,5 @@ idata = InterpolationData(seedname)
 idata.calculate_fine_phonons(qpts)
 sf = idata.calculate_structure_factor(scattering_lengths, T=100, dw_arg=[4,4,4])
 ```
+
+Documentation for calculate_structure_factor can be found [here](https://euphonic.readthedocs.io/en/latest/euphonic.data.interpolation.html#euphonic.data.interpolation.InterpolationData.calculate_structure_factor)
