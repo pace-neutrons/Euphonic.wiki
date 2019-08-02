@@ -5,7 +5,6 @@ To plot the S(Q,w) map, sqw_map must first be called on the data object:
 #!python
 
 from euphonic.data.interpolation import InterpolationData
-from euphonic.calculate.scattering import sqw_map
 from euphonic.plot.dispersion import plot_sqw_map
 import numpy as np
 
@@ -21,7 +20,7 @@ ebins = np.arange(0, 250, 2.5)
 
 idata = InterpolationData(seedname)
 idata.calculate_fine_phonons(qpts)
-sqw_map(idata, ebins, scattering_lengths, T=100, dw_grid=[4,4,4])
+idata.calculate_sqw_map(scattering_lengths, ebins, T=100, dw_grid=[4,4,4])
 fig, ims = plot_sqw_map(idata, ratio=1.0, cmap='plasma')
 
 # Example of adding a colorbar to the figure
