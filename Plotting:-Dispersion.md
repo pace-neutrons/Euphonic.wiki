@@ -5,12 +5,11 @@ Dispersion plotting is fairly straightforward. For phonons, the frequencies can 
 #!python
 
 from euphonic.data.phonon import PhononData
-from euphonic.calculate.dispersion import reorder_freqs
 from euphonic.plot.dispersion import plot_dispersion
 
 seedname = 'graphite'
 pdata = PhononData(seedname)
-reorder_freqs(pdata)
+pdata.reorder_freqs()
 fig = plot_dispersion(pdata, title='graphite')
 
 # Example of adding a title to the X-axis
