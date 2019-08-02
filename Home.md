@@ -7,7 +7,7 @@ For existing .phonon or .bands files, Euphonic can be run via the dispersion.py 
 **Python API**
 * [Reading Data](https://github.com/pace-neutrons/Euphonic/wiki/Reading-Data)
 * [Phonon Interpolation](https://github.com/pace-neutrons/Euphonic/wiki/Phonon-Interpolation)
-* [Dynamical Structure Factor](https://github.com/pace-neutrons/Euphonic/wiki/Dynamical-Structure-Factor-Calculations)
+* [Dynamical Structure Factor](https://github.com/pace-neutrons/Euphonic/wiki/Dynamical-Structure-Factor)
 * [Plotting: Dispersion](https://github.com/pace-neutrons/Euphonic/wiki/Plotting:-Dispersion)
 * [Plotting: DOS](https://github.com/pace-neutrons/Euphonic/wiki/Plotting:-DOS)
 * [Plotting: S(Q,w) Map](https://github.com/pace-neutrons/Euphonic/wiki/Plotting:-Dynamical-Structure-Factor-Intensities)
