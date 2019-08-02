@@ -7,7 +7,6 @@ The calculate_fine_phonons function also has several optional arguments:
 *   `asr` - `realspace` or `reciprocal`. Whether to enforce the acoustic sum rule  to correct the acoustic frequencies near the gamma point. By default no correction is applied.  
 *   `dipole` - `True` or `False`. Whether to calculate the dipole tail correction to the dynamical matrix. By default this is True if Born charges and dielectric permitivitty tensor are present.
 
-For more details see the docstring
 ```
 #!python
 
@@ -23,3 +22,5 @@ qpts = skp.get_explicit_k_path(structure)["explicit_kpoints_rel"]
 
 freqs, eigenvecs = idata.calculate_fine_phonons(qpts, asr='realspace')
 ```
+
+More detailed documentation for calculate_fine_phonons can be found [here](https://euphonic.readthedocs.io/en/latest/euphonic.data.interpolation.html#euphonic.data.interpolation.InterpolationData.calculate_fine_phonons)
