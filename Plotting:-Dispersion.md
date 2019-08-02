@@ -18,3 +18,4 @@ fig.text(0.5, 0.02, 'X-axis Title')
 # Now show the figure
 fig.show()
 ```
+More detailed documentation for plot_dispersion can be found [here](https://euphonic.readthedocs.io/en/latest/euphonic.plot.dispersion.html#euphonic.plot.dispersion.plot_dispersion)
