@@ -16,3 +16,5 @@ bdata = BandsData(seedname, path)
 pdata = PhononData(seedname, path)
 idata = InterpolationData(seedname, path)
 ```
+
+For more information, see the [Data docs](https://euphonic.readthedocs.io/en/latest/euphonic.data.html#submodules)
