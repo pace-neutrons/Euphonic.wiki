@@ -23,3 +23,5 @@ fig = plot_dos(bdata)
 # Now show the figure
 fig.show()
 ```
+
+More detailed documentation for calculate_dos can be found [here](https://euphonic.readthedocs.io/en/latest/euphonic.data.data.html#euphonic.data.data.Data.calculate_dos)
