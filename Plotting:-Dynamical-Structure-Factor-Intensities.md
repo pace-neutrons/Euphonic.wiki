@@ -29,3 +29,5 @@ fig.colorbar(ims[0])
 # Show the figure
 fig.show()
 ```
+
+For more detailed information, see [calculate_sqw_map docs](https://euphonic.readthedocs.io/en/latest/euphonic.data.interpolation.html#euphonic.data.interpolation.InterpolationData.calculate_sqw_map) and [plot_sqw_map docs](https://euphonic.readthedocs.io/en/latest/euphonic.plot.dispersion.html#euphonic.plot.dispersion.plot_sqw_map)
