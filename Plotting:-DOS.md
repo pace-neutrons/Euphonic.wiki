@@ -6,16 +6,17 @@ To plot DOS, the DOS must first be calculated with the calculate_dos function, w
 #!python
 
 from euphonic.data.bands import BandsData
-from euphonic.calculate.dos import calculate_dos
 from euphonic.plot.dos import plot_dos
+import numpy as np
 
 seedname = 'graphite'
 bdata = BandsData(seedname)
 
-# Widths in the same units as frequencies, in the case of .bands eV
-bin_width = 0.05
-gauss_width = 10.0
-calculate_dos(bdata, bin_width, gauss_width)
+# The calculate_dos function requires the energy bins be provided in the same
+# units as the frequencies (in the case of .bands eV):
+ebins = np.arange(0, 35, 0.1)
+gauss_width = 0.25
+bdata.calculate_dos(ebins, gauss_width)
 
 fig = plot_dos(bdata)
 
