@@ -12,9 +12,9 @@ from euphonic.data.interpolation import InterpolationData
 
 seedname = 'graphite'
 path = 'data'
-bdata = BandsData(seedname, path)
-pdata = PhononData(seedname, path)
-idata = InterpolationData(seedname, path)
+bdata = BandsData(seedname, path=path)
+pdata = PhononData(seedname, path=path)
+idata = InterpolationData(seedname, path=path)
 ```
 
 For more information, see the [Data docs](https://euphonic.readthedocs.io/en/latest/euphonic.data.html#submodules)
