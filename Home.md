@@ -1,9 +1,9 @@
 # Euphonic
 Euphonic is a Python package that can calculate phonon bandstructures and inelastic neutron scattering intensities from modelling code outputs (e.g. CASTEP). In addition, it can also do simple plotting, and can also plot dispersion and density of states from existing CASTEP .bands or .phonon files.
 
-For existing .phonon or .bands files, Euphonic can be run via the dispersion.py and dos.py scripts to plot dispersion and densities of states, but to interpolate phonons or calculate structure factors the Python API must be used. More detailed documentation on the function parameters can be found [here](https://euphonic.readthedocs.io/en/master/py-modindex.html)
+For existing .phonon or .bands files, Euphonic can be run via the dispersion.py and dos.py scripts to plot dispersion and densities of states, but to interpolate phonons or calculate structure factors the Python API must be used.
 
-**Python API**
+**Python API** - ([API Docs](https://euphonic.readthedocs.io/en/master/py-modindex.html))
 * [Reading Data](https://github.com/pace-neutrons/Euphonic/wiki/Reading-Data)
 * [Phonon Interpolation](https://github.com/pace-neutrons/Euphonic/wiki/Phonon-Interpolation)
 * [Dynamical Structure Factor](https://github.com/pace-neutrons/Euphonic/wiki/Dynamical-Structure-Factor)
