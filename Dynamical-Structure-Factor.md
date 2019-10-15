@@ -1,3 +1,5 @@
+[**API docs**](https://euphonic.readthedocs.io/en/master/euphonic.data.interpolation.html#euphonic.data.interpolation.InterpolationData.calculate_structure_factor)
+
 You can perform a dynamical structure factor calculation on a PhononData object or an InterpolationData object that has the freqs and eigenvecs attributes set with the structure_factor function.
 
 The structure_factor function also has several optional arguments:  
@@ -21,5 +23,3 @@ idata = InterpolationData(seedname)
 idata.calculate_fine_phonons(qpts)
 sf = idata.calculate_structure_factor(scattering_lengths, T=100, dw_arg=[4,4,4])
 ```
-
-More detailed documentation for calculate_structure_factor can be found [here](https://euphonic.readthedocs.io/en/latest/euphonic.data.interpolation.html#euphonic.data.interpolation.InterpolationData.calculate_structure_factor)
