@@ -1,3 +1,7 @@
+[**calculate_sqw_map API docs**](https://euphonic.readthedocs.io/en/master/euphonic.data.interpolation.html#euphonic.data.interpolation.InterpolationData.calculate_sqw_map)
+
+[**plot_sqw_map API docs**](https://euphonic.readthedocs.io/en/master/euphonic.plot.dispersion.html#euphonic.plot.dispersion.plot_sqw_map)
+
 A PhononData or InterpolationData object which has the sqw_map attribute set by the sqw_map function can produce a Q-E intensity plot. The plot_sqw_map function returns a Matplotlib figure.Figure instance, which has many functions to alter the axis settings, plot title etc. For more details see the [Matplotlib docs](https://matplotlib.org/api/\_as_gen/matplotlib.figure.Figure.html#matplotlib.figure.Figure) and the sqw_map and plot_sqw_map docstrings
 
 To plot the S(Q,w) map, sqw_map must first be called on the data object:
@@ -29,5 +33,3 @@ fig.colorbar(ims[0])
 # Show the figure
 fig.show()
 ```
-
-For more detailed information, see [calculate_sqw_map docs](https://euphonic.readthedocs.io/en/latest/euphonic.data.interpolation.html#euphonic.data.interpolation.InterpolationData.calculate_sqw_map) and [plot_sqw_map docs](https://euphonic.readthedocs.io/en/latest/euphonic.plot.dispersion.html#euphonic.plot.dispersion.plot_sqw_map)
