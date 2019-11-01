@@ -1,5 +1,3 @@
-# Installation
-
 ## Pip
 If you want to create plots, you will have to also install the optional Matplotlib dependency alongside Euphonic, with: 
 
